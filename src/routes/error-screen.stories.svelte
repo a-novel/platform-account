@@ -1,7 +1,7 @@
 <script module lang="ts">
   import ErrorPage from "./error-screen.svelte";
 
-  import { defineMeta } from "@storybook/addon-svelte-csf";
+  import { defineMeta } from "@storybook/sveltekit";
 
   const { Story } = defineMeta({
     title: "Authentication/Error pages",
