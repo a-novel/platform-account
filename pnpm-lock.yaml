@@ -206,14 +206,14 @@ importers:
         specifier: 0.3.0
         version: 0.3.0
       '@a-novel-kit/uikit':
-        specifier: 0.29.1
-        version: 0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        specifier: 0.29.2
+        version: 0.29.2(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@a-novel-kit/uikit-fonts':
-        specifier: 0.29.1
-        version: 0.29.1
+        specifier: 0.29.2
+        version: 0.29.2
       '@a-novel-kit/uikit-tokens':
-        specifier: 0.29.1
-        version: 0.29.1
+        specifier: 0.29.2
+        version: 0.29.2
       '@a-novel/service-authentication-rest':
         specifier: 2.29.0
         version: 2.29.0(@a-novel-kit/nodelib-browser@2.16.1(@grafana/faro-web-sdk@2.15.0)(@grafana/faro-web-tracing@2.15.0)(zod@4.6.7))(zod@4.6.7)
@@ -270,8 +270,8 @@ importers:
         specifier: 2.16.1
         version: 2.16.1(@a-novel-kit/nodelib-browser@2.16.1(@grafana/faro-web-sdk@2.15.0)(@grafana/faro-web-tracing@2.15.0)(zod@4.6.7))(jsdom@31.0.1)(playwright@1.65.2)
       '@a-novel-kit/uikit-storybook':
-        specifier: 0.29.1
-        version: 0.29.1(@storybook/addon-a11y@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-docs@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-svelte-csf@5.1.6(@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@storybook/addon-vitest@10.6.9(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(vitest@5.1.2))(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
+        specifier: 0.29.2
+        version: 0.29.2(@storybook/addon-a11y@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-docs@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-vitest@10.6.9(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(vitest@5.1.2))(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       '@eslint/compat':
         specifier: 2.1.1
         version: 2.1.1(eslint@10.15.0(jiti@2.7.0))
@@ -477,30 +477,29 @@ packages:
   '@a-novel-kit/ui-images@0.3.0':
     resolution: {integrity: sha512-XISdfMiwMWfaFNfxdwrJN83oBjcnz90TO2FhjEgIkkcayTEIWXJSDJ1CRcNpVgZRcp4dswAhzvB1Jpridvw42Q==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/ui-images/0.3.0/39d74d81f8a64bd4574424c738c14f0d9053cc57}
 
-  '@a-novel-kit/uikit-fonts@0.29.1':
-    resolution: {integrity: sha512-DWApd7YcQBiIzyVDQoPicoLbCz8G+OdMyRctYP8ssa3nCaikecFzvNGvkeNihu3hHx7/rWcYSGi9V+oFTN4U+Q==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-fonts/0.29.1/8a8382cfaddfa5d218e2a72fddd4b298c032452a}
+  '@a-novel-kit/uikit-fonts@0.29.2':
+    resolution: {integrity: sha512-haZBnOExmnQLpO4SVicnrLB9C/gVg18NPuDc4tT9nsSqtxtPVcagTAEy+HNElhJLwJLPLmVPstm81jPiIKXOnA==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-fonts/0.29.2/da27b30fbcb800a96ee87a80a19ebfbff5ea9179}
 
-  '@a-novel-kit/uikit-storybook@0.29.1':
-    resolution: {integrity: sha512-DMrfwwrBmR/nTC7+AojEcdtQJNrU6IJVDUYY+i40MhmYSIsXJzlpg2rOie+zQSLmtydj/7tvsLNkn6arJtAmSg==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-storybook/0.29.1/dabb042be553bcecd7c52dc1d1d92f0ca7cf8496}
+  '@a-novel-kit/uikit-storybook@0.29.2':
+    resolution: {integrity: sha512-hYxHjZw8zeXKkS4r9Rta4nfI6c1fbh522Y3RBM00bcXLL7yeLhga0ntUfPDMlhDc5/G7oFU5H6KtnyEZQ8ps1A==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-storybook/0.29.2/9928f172f52f6ad64c55970bb7305b56eca8783a}
     peerDependencies:
-      '@storybook/addon-a11y': ^10.6.8
-      '@storybook/addon-docs': ^10.6.8
-      '@storybook/addon-svelte-csf': ^5.1.6
-      '@storybook/addon-vitest': ^10.6.8
+      '@storybook/addon-a11y': ^11.0.1
+      '@storybook/addon-docs': ^11.0.1
+      '@storybook/addon-vitest': ^11.0.1
       react: ^19.3.1
-      storybook: ^10.6.8
-      svelte: ^5.59.1
+      storybook: ^11.0.1
+      svelte: ^5.59.2
 
-  '@a-novel-kit/uikit-tokens@0.29.1':
-    resolution: {integrity: sha512-nXEkHAjUVFzzs0rh+OIXkXK+g5tADLEXUSE4t5vHa64Eg9LGKTcTmFiZPjiPZoK/wdXLfbXiJOjWhe5+3QGq8Q==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-tokens/0.29.1/342a3f03f4bf41d06a5f4c947dc9596b49524b95}
+  '@a-novel-kit/uikit-tokens@0.29.2':
+    resolution: {integrity: sha512-vK5S54gXVWdGNz34cZvMq210mmfKztswtx7jl+MSMCCT/zA2lx9VAOWjiPiefwEUf+hIEDNDzlHZ09ONUn8tag==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit-tokens/0.29.2/016877c982fd43d92a845aaeda3b727a97b8483f}
     hasBin: true
 
-  '@a-novel-kit/uikit@0.29.1':
-    resolution: {integrity: sha512-Q/9VGRVZVKlp4xAnDJVglX3ol5azFRcWQ7x+jN3vEXYlEZrpXKYm8g08ebJaiIWxdrLh5VM4S3OolYdSO65jXw==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit/0.29.1/8d9eae151aef59642bd754ad1533afc782b73ed5}
+  '@a-novel-kit/uikit@0.29.2':
+    resolution: {integrity: sha512-9ABk3vhXLvPsw1WukQcko+SJ7V9MJtXbeaV7DO48Llc92V5RPa9FAES54cNcSsJSvf8v9jrtxpV88oPEDZyWWw==, tarball: https://npm.pkg.github.com/download/@a-novel-kit/uikit/0.29.2/c1be9317bd504884f32762b8b3ebc8b6ff1c8b67}
     peerDependencies:
-      '@a-novel-kit/nodelib-i18n': ^2.15.1
-      i18next: ^27.2.4
-      svelte: ^5.59.1
+      '@a-novel-kit/nodelib-i18n': ^2.16.1
+      i18next: ^27.2.10
+      svelte: ^5.59.2
 
   '@a-novel/service-authentication-rest@2.29.0':
     resolution: {integrity: sha512-BmfRtrl0PiUUQolIffzj91n47/NziAu88BO6YrwucoNQh6rHNCkypt7hXv/8cLDpGlXK++x+pwUdLX83RRm4Dg==, tarball: https://npm.pkg.github.com/download/@a-novel/service-authentication-rest/2.29.0/49f217bf63013cedcac921da4ee63a57cf705af5}
@@ -3524,15 +3523,14 @@ snapshots:
 
   '@a-novel-kit/ui-images@0.3.0': {}
 
-  '@a-novel-kit/uikit-fonts@0.29.1': {}
+  '@a-novel-kit/uikit-fonts@0.29.2': {}
 
-  '@a-novel-kit/uikit-storybook@0.29.1(@storybook/addon-a11y@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-docs@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-svelte-csf@5.1.6(@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(@storybook/addon-vitest@10.6.9(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(vitest@5.1.2))(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@a-novel-kit/uikit-storybook@0.29.2(@storybook/addon-a11y@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-docs@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1)))(@storybook/addon-vitest@10.6.9(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(vitest@5.1.2))(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@a-novel-kit/uikit-fonts': 0.29.1
-      '@a-novel-kit/uikit-tokens': 0.29.1
+      '@a-novel-kit/uikit-fonts': 0.29.2
+      '@a-novel-kit/uikit-tokens': 0.29.2
       '@storybook/addon-a11y': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))
       '@storybook/addon-docs': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))
-      '@storybook/addon-svelte-csf': 5.1.6(@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(svelte@5.59.2(@typescript-eslint/types@8.74.0))(vite@8.3.8(@types/node@26.6.10)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@storybook/addon-vitest': 10.6.9(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.9(prettier@3.10.1)(react@19.3.1))(vitest@5.1.2)
       colorjs.io: 0.7.1
       react: 19.3.1
@@ -3542,13 +3540,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@a-novel-kit/uikit-tokens@0.29.1': {}
+  '@a-novel-kit/uikit-tokens@0.29.2': {}
 
-  '@a-novel-kit/uikit@0.29.1(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
+  '@a-novel-kit/uikit@0.29.2(@a-novel-kit/nodelib-i18n@2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0)))(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))':
     dependencies:
       '@a-novel-kit/nodelib-i18n': 2.16.1(i18next@27.2.9(typescript@6.0.3))(svelte@5.59.2(@typescript-eslint/types@8.74.0))
-      '@a-novel-kit/uikit-fonts': 0.29.1
-      '@a-novel-kit/uikit-tokens': 0.29.1
+      '@a-novel-kit/uikit-fonts': 0.29.2
+      '@a-novel-kit/uikit-tokens': 0.29.2
       '@lucide/svelte': 1.80.0(svelte@5.59.2(@typescript-eslint/types@8.74.0))
       i18next: 27.2.9(typescript@6.0.3)
       svelte: 5.59.2(@typescript-eslint/types@8.74.0)
