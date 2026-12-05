@@ -8,7 +8,7 @@
   import { reviewStoryGlobals } from "@a-novel-kit/uikit-storybook";
   import { PasswordSchema } from "@a-novel/service-authentication-rest";
 
-  import { defineMeta } from "@storybook/addon-svelte-csf";
+  import { defineMeta } from "@storybook/sveltekit";
   import type { StoryContext } from "@storybook/sveltekit";
   import { expect, within } from "storybook/test";
 

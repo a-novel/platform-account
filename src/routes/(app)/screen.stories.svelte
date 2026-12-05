@@ -10,7 +10,7 @@
   import { reviewStoryGlobals } from "@a-novel-kit/uikit-storybook";
   import ScrollPreview from "@a-novel-kit/uikit-storybook/ScrollPreview.svelte";
 
-  import { defineMeta } from "@storybook/addon-svelte-csf";
+  import { defineMeta } from "@storybook/sveltekit";
   import type { StoryContext } from "@storybook/sveltekit";
   import { expect, waitFor, within } from "storybook/test";
 
