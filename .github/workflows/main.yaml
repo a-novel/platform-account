@@ -150,7 +150,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # renovate: datasource=npm depName=playwright
-      image: mcr.microsoft.com/playwright:v1.65.1-noble
+      image: mcr.microsoft.com/playwright:v1.65.2-noble
     permissions:
       contents: read
       packages: read
