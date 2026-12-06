@@ -23,7 +23,7 @@ services:
     healthcheck: *postgres-healthcheck
 
   postgres-json-keys:
-    image: ghcr.io/a-novel/service-json-keys/database:v2.19.0@sha256:bfd3593b5a6ae50e6451bc0a376fd5e1fec76ca0777146acc1454de0f787d4a4
+    image: ghcr.io/a-novel/service-json-keys/database:v2.20.0@sha256:bfd3593b5a6ae50e6451bc0a376fd5e1fec76ca0777146acc1454de0f787d4a4
     environment: *postgres-environment
     healthcheck: *postgres-healthcheck
 
@@ -42,7 +42,7 @@ services:
       MP_DISABLE_WAL: "true"
 
   service-json-keys:
-    image: ghcr.io/a-novel/service-json-keys/standalone-grpc:v2.19.0@sha256:0d5bee828e604888551939e84024831c571ee2914b370728a8ce394623eb1b50
+    image: ghcr.io/a-novel/service-json-keys/standalone-grpc:v2.20.0@sha256:78eefec381ed787c92d4e6668268e350fcb7742cb348ecad6dccd0b5e10651ac
     healthcheck:
       test: ["CMD", "grpcurl", "--plaintext", "-d", "", "localhost:8080", "grpc.health.v1.Health/Check"]
       interval: 1s
@@ -62,7 +62,7 @@ services:
 
   # JSON keys' public API, whose keys verify access tokens on the platform.
   json-keys-rest:
-    image: ghcr.io/a-novel/service-json-keys/rest:v2.19.0@sha256:38ec08a253e0c85d855314f3db38d66fcc64260da8f0442a00441eb42bacaf92
+    image: ghcr.io/a-novel/service-json-keys/rest:v2.20.0@sha256:8f519d88468103a831c789f96f7fbe414729d328ef0e82d842c3ba2929453d47
     ports:
       - "127.0.0.1:14103:8080"
     # The gRPC server's start migrates the database and creates the keys this server lists.
