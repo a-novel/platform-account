@@ -55,7 +55,7 @@
     "@a-novel-kit/uikit-fonts": "0.29.2",
     "@a-novel-kit/uikit-tokens": "0.29.2",
     "@a-novel/service-authentication-rest": "2.29.0",
-    "@a-novel/service-json-keys-rest": "2.19.0",
+    "@a-novel/service-json-keys-rest": "2.20.0",
     "@a-novel/service-profile-rest": "1.2.0",
     "@grafana/faro-web-sdk": "2.16.0",
     "@grafana/faro-web-tracing": "2.16.0",
