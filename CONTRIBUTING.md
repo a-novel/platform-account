@@ -51,7 +51,8 @@ The account page is the worked example of a screen.
 Home. A protected route calls `requireAuthorization` (`src/lib/server/auth/authorization.ts`) in
 each of its loads and actions. Without a session, a load redirects with 307 to the login dialog over
 `/account`, and a form action with 303. A request that already names a dialog in its `auth` parameter
-gets a 401 locked page under that dialog instead.
+gets a 401 locked page under that dialog instead. The locked page shows nothing of its own, and its
+dialog stays open: it has no close control, and Escape does nothing.
 
 No page may be framed, since any page can open the login dialog. The server hook refuses framing on
 every response.
