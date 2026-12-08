@@ -1,16 +1,5 @@
 # Contributing to platform-account
 
-This document is about working on the account platform's code, copy and tests. Read the
-[project overview](./README.md) first. The [developer guide](https://a-novel-kit.github.io/stack/)
-sets up the workspace and its shared commands.
-
-Every platform shares one architecture: where code goes, how a screen is built, the server and
-session rules, copy and translations, and the test suites. Read
-[Platforms](https://a-novel-kit.github.io/stack/architecture/platforms) before you change this one.
-The [published Storybook](https://a-novel.github.io/platform-account/) shows every screen state.
-
-## What the platform serves
-
 Users of every Agora app manage their account here: the public profile's username and picture, the
 password, the email address and its pending change, the devices logged in, the language and the
 privacy settings. The platform also serves the pages behind the authentication service's email
@@ -19,6 +8,15 @@ Agora apps.
 
 It is the only platform that asks for a password, and every other Agora app signs people in through
 it. Its server also serves each profile picture at `/profile/picture/<id>`, which the other apps load.
+
+The [README](./README.md) covers deploying the platform, and the
+[developer guide](https://a-novel-kit.github.io/stack/) sets up the workspace and its shared
+commands.
+
+Every platform shares one architecture: where code goes, how a screen is built, the server and
+session rules, copy and translations, and the test suites. Read
+[Platforms](https://a-novel-kit.github.io/stack/architecture/platforms) before you change this one.
+The [published Storybook](https://a-novel.github.io/platform-account/) shows every screen state.
 
 ## Where code goes
 
@@ -84,15 +82,9 @@ The pages under `/ext` complete the links the authentication service emails.
 
 ## Copy
 
-The account platform adds these terms to the shared ones:
-
-| Concept              | English         | French             |
-| -------------------- | --------------- | ------------------ |
-| The waitlist         | invitation list | liste d’invitation |
-| A one-time email URL | link            | lien               |
-
-An email-link page names its closing link for where it leads. A password reset ends on "Log in",
-because the reset does not open a session. A dead invitation link offers "Request an invitation",
+Copy follows uikit's
+[Content and layout guideline](https://a-novel-kit.github.io/uikit/?path=/docs/guidelines-content-layout--documentation),
+whose vocabulary every Agora app shares. A dead invitation link offers "Request an invitation",
 the only control that names the request so: everywhere else it reads "Register".
 
 ## End-to-end journeys
