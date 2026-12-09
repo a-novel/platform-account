@@ -11,47 +11,28 @@
     <img
       alt="Agora"
       src="https://raw.githubusercontent.com/a-novel-kit/ui-assets/master/packages/images/files/banner/960h/agora-banner-light.png"
-      width="1010"
+      width="956"
     />
   </picture>
 </p>
 
 # Account platform
 
-Where Agora users manage their account and complete the links Agora emails them.
+Where Agora users sign in, manage their account and complete the links Agora emails them.
 
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/agorastoryverse)](https://twitter.com/agorastoryverse)
-[![Discord](https://img.shields.io/discord/1315240114691248138?logo=discord)](https://discord.gg/rp4Qr8cA)
+[![Fluxer](https://img.shields.io/badge/Fluxer-Agora-blue?logo=fluxer)](https://fluxer.gg/zrf7UIAg)
 
 <hr />
 
 ![GitHub repo file or directory count](https://img.shields.io/github/directory-file-count/a-novel/platform-account)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/a-novel/platform-account)
 [![License: RPL-1.5](https://img.shields.io/badge/license-RPL--1.5-blue)](LICENSE)
+
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/a-novel/platform-account/main.yaml)
 [![codecov](https://codecov.io/gh/a-novel/platform-account/graph/badge.svg)](https://codecov.io/gh/a-novel/platform-account)
 
 ![Coverage graph](https://codecov.io/gh/a-novel/platform-account/graphs/sunburst.svg)
-
-## What it does
-
-The account platform is the browser application where users of every Agora app manage their
-account: the public profile's username and picture, the password, the email address and its
-pending change, and the privacy settings. It also
-serves the pages behind the authentication service's email links, which create an account, reset a
-password and confirm a new email. Its header lists the other Agora apps.
-
-It is also where every other Agora app signs people in. An app sends the visitor to `/authorize`
-with an OAuth 2.0 authorization request ([RFC 6749](https://www.rfc-editor.org/rfc/rfc6749#section-4.1),
-with PKCE). The platform logs the visitor in if needed, then sends them back to the app with a
-one-time code, which the app's server exchanges with the authentication service.
-
-Its SvelteKit server renders the pages and is the only caller of the authentication and profile
-services. Session tokens stay in server-set cookies and never reach browser code. The server also
-serves each profile picture at `/profile/picture/<id>`.
-
-The platform ships as one container image. The
-[published Storybook](https://a-novel.github.io/platform-account/) shows every screen state.
 
 ## Deploying
 
