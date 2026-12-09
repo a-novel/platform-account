@@ -115,7 +115,7 @@
     "vitest": "5.1.2",
     "vitest-browser-svelte": "3.1.0"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
     "node": ">=24.0.0",
     "npm": ">=10.9.2"
