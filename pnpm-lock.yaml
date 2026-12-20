@@ -193,7 +193,7 @@ importers:
     dependencies:
       '@a-novel-kit/nodelib-browser':
         specifier: 2.17.0
-        version: 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+        version: 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       '@a-novel-kit/nodelib-i18n':
         specifier: 2.17.0
         version: 2.17.0(i18next@27.2.13(typescript@6.0.3))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
@@ -202,7 +202,7 @@ importers:
         version: 2.17.0(@opentelemetry/api@1.10.0)(@opentelemetry/context-async-hooks@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/core@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/exporter-trace-otlp-proto@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation-undici@0.37.0(@opentelemetry/api@1.10.0))(@opentelemetry/instrumentation@0.303.0(@opentelemetry/api@1.10.0))(@opentelemetry/resources@3.2.0(@opentelemetry/api@1.10.0))(@opentelemetry/sdk-trace@3.2.0(@opentelemetry/api@1.10.0))
       '@a-novel-kit/nodelib-svelte':
         specifier: 2.17.0
-        version: 2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+        version: 2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       '@a-novel-kit/ui-images':
         specifier: 0.3.0
         version: 0.3.0
@@ -217,19 +217,19 @@ importers:
         version: 0.29.2
       '@a-novel/service-authentication-rest':
         specifier: 2.29.0
-        version: 2.29.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)
+        version: 2.29.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)
       '@a-novel/service-json-keys-rest':
         specifier: 2.20.0
-        version: 2.20.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)
+        version: 2.20.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)
       '@a-novel/service-profile-rest':
         specifier: 1.2.0
-        version: 1.2.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)
+        version: 1.2.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)
       '@grafana/faro-web-sdk':
-        specifier: 2.16.1
-        version: 2.16.1
+        specifier: 2.17.0
+        version: 2.17.0
       '@grafana/faro-web-tracing':
-        specifier: 2.16.1
-        version: 2.16.1
+        specifier: 2.17.0
+        version: 2.17.0
       '@lucide/svelte':
         specifier: 1.94.0
         version: 1.94.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))
@@ -269,7 +269,7 @@ importers:
         version: 2.17.0(d5c0abe1317ece598f22ffb4cc9ce4ee)
       '@a-novel-kit/nodelib-test':
         specifier: 2.17.0
-        version: 2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(jsdom@31.3.0)(playwright@1.66.0)
+        version: 2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(jsdom@31.3.0)(playwright@1.66.0)
       '@a-novel-kit/uikit-storybook':
         specifier: 0.29.2
         version: 0.29.2(@storybook/addon-a11y@11.0.7(storybook@11.0.7(prettier@3.10.3)(react@19.3.1)))(@storybook/addon-docs@11.0.7(storybook@11.0.7(prettier@3.10.3)(react@19.3.1)))(@storybook/addon-vitest@11.0.7(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.7(prettier@3.10.3)(react@19.3.1))(vitest@5.1.2))(react@19.3.1)(storybook@11.0.7(prettier@3.10.3)(react@19.3.1))(svelte@5.61.1(@typescript-eslint/types@8.76.0))
@@ -795,11 +795,11 @@ packages:
   '@grafana/faro-core@2.18.0':
     resolution: {integrity: sha512-SKoAS+CknZ7fdRLjtG+VMoa9IBZt0cLKNgwvaoIZGoRhCfnmgD4GoQWY0miAmz4GmFUoqOEXL6q8ozA24axuuw==}
 
-  '@grafana/faro-web-sdk@2.16.1':
-    resolution: {integrity: sha512-uRTWA16u2eQ/suNVe00jfEA8oZyX/ABb9EAzmpmrq8mSfd5Alik8cxn1rSIed3Au2In/yn4O3l0ONdK70NueKA==}
+  '@grafana/faro-web-sdk@2.17.0':
+    resolution: {integrity: sha512-siC2IyDNpoRVcONSTJBN7aDnbGOvfix9VklF+CyOl/7lQtppKJfCSXUDRBKqVkz4IMsiG1eywnjYh41Jpu34eA==}
 
-  '@grafana/faro-web-tracing@2.16.1':
-    resolution: {integrity: sha512-IBAuuxE9N3GA9gyha4026xNIQVokN01T0zY0nH1bCXsKDbi2f20LhbzFxOReL6dNjH6pH2KccR0W8kkAwq6p9Q==}
+  '@grafana/faro-web-tracing@2.17.0':
+    resolution: {integrity: sha512-P2hLKqHcxJg5TOhL8Poqgo6y3C7bQE8YcIS63em94QhNd1j7DET2eHQs52R1pSjWSvI9PZsUb6G9sMM3WbY86w==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3183,10 +3183,10 @@ packages:
 
 snapshots:
 
-  '@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)':
+  '@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)':
     dependencies:
-      '@grafana/faro-web-sdk': 2.16.1
-      '@grafana/faro-web-tracing': 2.16.1
+      '@grafana/faro-web-sdk': 2.17.0
+      '@grafana/faro-web-tracing': 2.17.0
       zod: 4.6.7
 
   '@a-novel-kit/nodelib-config@2.17.0(d5c0abe1317ece598f22ffb4cc9ce4ee)':
@@ -3238,14 +3238,14 @@ snapshots:
       '@opentelemetry/resources': 3.2.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace': 3.2.0(@opentelemetry/api@1.10.0)
 
-  '@a-novel-kit/nodelib-svelte@2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
+  '@a-novel-kit/nodelib-svelte@2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
     dependencies:
-      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
-  '@a-novel-kit/nodelib-test@2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(jsdom@31.3.0)(playwright@1.66.0)':
+  '@a-novel-kit/nodelib-test@2.17.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(jsdom@31.3.0)(playwright@1.66.0)':
     dependencies:
-      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       jsdom: 31.3.0
       playwright: 1.66.0
 
@@ -3279,19 +3279,19 @@ snapshots:
       i18next: 27.2.13(typescript@6.0.3)
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
-  '@a-novel/service-authentication-rest@2.29.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)':
+  '@a-novel/service-authentication-rest@2.29.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       zod: 4.6.7
 
-  '@a-novel/service-json-keys-rest@2.20.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)':
+  '@a-novel/service-json-keys-rest@2.20.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       zod: 4.6.7
 
-  '@a-novel/service-profile-rest@1.2.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7))(zod@4.6.7)':
+  '@a-novel/service-profile-rest@1.2.0(@a-novel-kit/nodelib-browser@2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.16.1)(@grafana/faro-web-tracing@2.16.1)(zod@4.6.7)
+      '@a-novel-kit/nodelib-browser': 2.17.0(@grafana/faro-web-sdk@2.17.0)(@grafana/faro-web-tracing@2.17.0)(zod@4.6.7)
       zod: 4.6.7
 
   '@babel/generator@7.29.21':
@@ -3486,15 +3486,16 @@ snapshots:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/otlp-transformer': 0.223.3(@opentelemetry/api@1.10.0)
 
-  '@grafana/faro-web-sdk@2.16.1':
+  '@grafana/faro-web-sdk@2.17.0':
     dependencies:
       '@grafana/faro-core': 2.18.0
       ua-parser-js: 1.0.42
       web-vitals: 6.2.3
 
-  '@grafana/faro-web-tracing@2.16.1':
+  '@grafana/faro-web-tracing@2.17.0':
     dependencies:
-      '@grafana/faro-web-sdk': 2.16.1
+      '@grafana/faro-core': 2.18.0
+      '@grafana/faro-web-sdk': 2.17.0
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/core': 2.12.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/exporter-trace-otlp-http': 0.223.3(@opentelemetry/api@1.10.0)
