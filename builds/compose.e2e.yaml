@@ -33,7 +33,7 @@ services:
     healthcheck: *postgres-healthcheck
 
   mailserver:
-    image: ghcr.io/axllent/mailpit:v1.35.1
+    image: ghcr.io/axllent/mailpit:v1.35.2
     ports:
       - "127.0.0.1:14825:8025"
     environment:
